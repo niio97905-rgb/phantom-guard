@@ -1,0 +1,46 @@
+# PhantomGuard configuration
+alerts:
+  prefix: "&8[&dPhantomGuard&8] &7"
+  permission: phantomguard.alerts
+  to-console: true
+
+decay:
+  # Every interval-seconds, each violation level drops by amount
+  interval-seconds: 15
+  amount: 1
+
+punish:
+  # Commands run when a player reaches a check's max-vl. %player% is replaced.
+  # Leaving this list empty only alerts staff.
+  commands:
+    - "kick %player% &cSuspicious movement detected (PhantomGuard)"
+  reset-after-punish: true
+
+checks:
+  speed:
+    enabled: true
+    max-vl: 12
+    # Maximum horizontal blocks allowed per move event.
+    max-distance: 0.45
+    # Added allowance per speed potion amplifier level.
+    potion-bonus: 0.12
+  fly:
+    enabled: true
+    max-vl: 10
+    # Milliseconds of continuous rising while airborne before flagging.
+    max-rise-ms: 750
+    # Milliseconds hovering in air before flagging.
+    max-hover-ms: 4000
+  reach:
+    enabled: true
+    max-vl: 8
+    # Distance from attacker's eyes to victim hitbox.
+    max-distance: 3.3
+  autoclicker:
+    enabled: true
+    max-vl: 10
+    max-cps: 18
+  nuker:
+    enabled: true
+    max-vl: 8
+    max-blocks-per-second: 12

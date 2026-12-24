@@ -1,0 +1,21 @@
+name: PhantomGuard
+version: 1.0.0
+main: dev.phantom.phantomguard.PhantomGuardPlugin
+api-version: '1.21'
+author: Kai
+description: Lightweight prediction-assisted anti-cheat (Speed, Fly, Reach, AutoClicker, Nuker).
+commands:
+  phantomguard:
+    description: PhantomGuard main command
+    usage: /phantomguard <alerts|vl|reset|reload>
+    aliases: [pg, phantomguard, ac]
+permissions:
+  phantomguard.alerts:
+    description: Receive anti-cheat alerts
+    default: op
+  phantomguard.admin:
+    description: Manage PhantomGuard
+    default: op
+  phantomguard.bypass:
+    description: Bypass all checks
+    default: false

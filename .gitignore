@@ -1,0 +1,5 @@
+out/
+dist/
+build/
+.gradle/
+libs/
